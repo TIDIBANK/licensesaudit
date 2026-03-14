@@ -1,0 +1,32 @@
+{
+  "licenses": [
+    {
+      "code": "AUDIT-2025-MASTER-PRO",
+      "client": "Licence Pro",
+      "actif": true,
+      "expires": null,
+      "machines": ["586ad6e7b6cd539686cf9039"]
+    },
+    {
+      "code": "AUDIT-2025-DEMO-001",
+      "client": "Demo",
+      "actif": true,
+      "expires": "2026-12-31",
+      "machines": ["5e4178c8fed9e24d52678c35"]
+    },
+    {
+      "code": "AUDIT-CABINET-ALPHA",
+      "client": "Cabinet Alpha",
+      "actif": true,
+      "expires": null,
+      "machines": []
+    },
+    {
+      "code": "AUDIT-CABINET-BETA",
+      "client": "Cabinet Beta",
+      "actif": false,
+      "expires": null,
+      "machines": []
+    }
+  ]
+}
